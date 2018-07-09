@@ -8,3 +8,16 @@
 * [Сетка Bootsrap 4.1](https://getbootstrap.com/docs/4.1/layout/grid/)
 * [Компоненты Bootstrap 4.1](https://getbootstrap.com/docs/4.1/components/alerts/)
 * [Шрифты Google](https://fonts.google.com/)
+
+03.
+
+```
+Сверстать четыре страницы:
+
+1) Вход
+2) Регистрация
+3) Логика 1
+4) Логика 2
+
+- Придумать себе проект, какой-либо сайт с какой-либо логику.
+```
